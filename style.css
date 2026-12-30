@@ -1,0 +1,9 @@
+:root { color-scheme: light dark; }
+body { font: 17px/1.55 -apple-system, system-ui, sans-serif; max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+img.icon { width: 88px; height: 88px; border-radius: 20px; display: block; }
+h1 { font-size: 1.8rem; line-height: 1.2; margin: 1rem 0 .3rem; }
+h2 { font-size: 1.15rem; margin: 2rem 0 .3rem; }
+p, ul { margin: .4rem 0 .8rem; }
+a { color: #c8500f; }
+.quiet { opacity: .7; }
+@media (prefers-color-scheme: dark) { a { color: #ff9a5c; } }
